@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deslop"
+  short_description: "Review or simplify a diff while preserving behavior"
+  default_prompt: "Use $deslop to review this change for unnecessary complexity without editing any files."

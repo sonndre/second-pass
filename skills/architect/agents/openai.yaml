@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architect"
+  short_description: "Design state ownership, interfaces and migration"
+  default_prompt: "Use $architect to sketch who owns this state and how existing callers can migrate safely."

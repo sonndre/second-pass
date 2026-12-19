@@ -1,0 +1,1 @@
+We're replacing a spreadsheet with a stock updater in our Python app. The design in proposal.txt feels heavy for our team of two. What would you actually build? Please sketch the core logic, walk through the sample, and explain which parts of the proposal you'd keep or drop.

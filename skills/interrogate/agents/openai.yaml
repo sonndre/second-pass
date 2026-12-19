@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interrogate"
+  short_description: "Challenge a change and replay the evidence behind each finding"
+  default_prompt: "Use $interrogate to independently challenge this change and reproduce any material defects. Report findings without editing."

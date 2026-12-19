@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learn from a Failure"
+  short_description: "Turn a recurring defect into a focused preventive check"
+  default_prompt: "Use $learn to identify which recurring mistake warrants a lasting check and where that check belongs. Propose the change only."

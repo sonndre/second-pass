@@ -1,0 +1,3 @@
+The morning dispatch sheet shows too few totes for Hill on Monday. Tuesday looks right. Can you pin down the cause in dispatch.py, show a small reproduction, and suggest a focused fix with a regression check?
+
+Each row is a separate pickup. We need the total totes for each route, with routes listed in order of their earliest pickup. The input can arrive out of order.

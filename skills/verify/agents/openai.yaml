@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Behavior"
+  short_description: "Exercise a stated behavior and document the evidence"
+  default_prompt: "Use $verify to test this behavior on the target version and report what remains unverified."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Edit vague prose while preserving voice and evidence"
+  default_prompt: "Use $unslop to tighten this draft while preserving my voice, the evidence and the limits of the claims."

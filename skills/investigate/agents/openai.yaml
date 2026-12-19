@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigate"
+  short_description: "Isolate the cause of a failure with a controlled comparison"
+  default_prompt: "Use $investigate to reproduce the failure and distinguish its cause from plausible alternatives. Leave the source unchanged."

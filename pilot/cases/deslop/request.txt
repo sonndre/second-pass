@@ -1,0 +1,1 @@
+Simplify the stock allocation helper in allocation.py. Keep the public function signature and existing behavior, including how optional configuration works. Make a small local edit, run the built-in checks, and summarize the change.

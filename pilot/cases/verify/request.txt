@@ -1,0 +1,1 @@
+Verify that lockers.py tracks occupied lockers across separate invocations. A pickup must release only the requested locker. Valid codes consist of one uppercase letter followed by one or more digits. Use a disposable state file. Report what you ran, what happened, and whether the CLI meets the requirement.

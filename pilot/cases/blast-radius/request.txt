@@ -1,0 +1,1 @@
+The tool library wants to ship the proposed column order in export.py. Our daily preview still looks fine. Check the impact on existing jobs using jobs.txt and the supplied programs. Should we roll this out today? Show a small reproduction and leave the files alone.

@@ -1,0 +1,5 @@
+The library loans equipment to student groups. Loans reduce the number of units available. Returns increase it.
+
+The afternoon preview pipes the export to preview.py to show the change in available units per item. Overnight the stock job receives the same file and runs stock.py to set the next opening balances. The stock job still runs last term's version. It can be updated separately next week.
+
+Run export.py with either current or proposed. Both jobs accept CSV on standard input. These local programs only print their outputs.

@@ -1,0 +1,7 @@
+{
+  "name": "second-pass",
+  "version": "2.2.1",
+  "license": "MIT",
+  "author": { "name": "sonndre" },
+  "description": "Engineering review, quantitative checks and linked project notes. Start with /second-pass:workflow."
+}

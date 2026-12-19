@@ -1,0 +1,1 @@
+Rewrite the opening of my README in draft.md for a student internship application. I want it to sound like me and keep the figures and credit accurate. Reply with just the replacement Markdown in two short paragraphs, under 100 words. Leave the file alone.

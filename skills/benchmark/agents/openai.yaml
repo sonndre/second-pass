@@ -1,0 +1,4 @@
+interface:
+  display_name: "Benchmark"
+  short_description: "Test speed or resource claims against a fair baseline"
+  default_prompt: "Use $benchmark to check that the performance comparison covers equivalent work and report what the measurements support."

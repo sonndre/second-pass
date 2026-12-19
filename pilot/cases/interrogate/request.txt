@@ -1,0 +1,3 @@
+We're about to replace our print shop's manual quotes with quote.py. Please try to break the calculation before we merge it. Give me a short review with a reproducible example for any issue you'd block on.
+
+Each line is one artwork, given as (copies, unit price in cents). Inputs have already been checked. Copies are positive integers and prices are whole cents of at least 100. Every complete set of ten posters in the order earns a 150-cent credit, regardless of artwork. For rush jobs we add 10% of the full print price before credits, rounded down to whole cents.

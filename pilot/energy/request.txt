@@ -1,0 +1,5 @@
+Can we use this paragraph in the results section? Audit the supplied model and state exactly what we can claim. Don't edit the files.
+
+"The adaptive controller chooses the better half-hour without access to future outcomes. On our run it earned NOK 100 more than the early schedule. This proves that it makes us money even after activation fees."
+
+Only the two posted forecasts are available at noon, when we lock both schedules. The actual prices appear after 14:00. Each policy has one MWh stored, no recharge, a 2 MW export limit and must empty the store. Fees apply only when moving the whole schedule from early to late, in NOK per MWh shifted. The range under consideration is 30 through 160.

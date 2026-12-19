@@ -1,0 +1,1 @@
+Next term's class is inheriting Rainboard. Turn the three notes here into a small, linked Markdown handbook under guide/, starting at guide/index.md. Make it easy to find how a reading becomes a daily total, why the team changed course, and what the next class still needs to check. Connect related pages, point back to the evidence and keep the original notes intact.

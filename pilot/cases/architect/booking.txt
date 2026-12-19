@@ -1,0 +1,7 @@
+A reservation has a stable ticket number, a member and a time slot on a specific machine. Each slot can hold one reservation. A member can have bookings for several different machines.
+
+The desk kiosk currently calls create(member, slot) and cancel(ticket) on our service. Only the service has database access. The database supports transactions and enforces a unique machine and time pair. The kiosk cannot be updated for six weeks. It must still create and cancel bookings during that time.
+
+Members want to move a reservation to a different time on the same machine. If they cannot get the new slot, their original booking must remain available to them. The workshop door reads the ticket number on their printed pass and looks up the current booking each time. We cannot issue a new pass when a booking moves.
+
+The phone page and the desk may both show a slot as free before either confirms it.

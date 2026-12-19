@@ -1,0 +1,1 @@
+My lab partner wants to put "The new renderer is at least 1.25 times as fast on each of our two scenes" on our poster. Can we defend that from this lab session? Write a short assessment in assessment.md, including what you'd put on the poster, and leave a calculation I can rerun here. Follow the lab sheet and keep the original data intact.

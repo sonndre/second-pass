@@ -1,0 +1,5 @@
+June 3   Changed the Trips menu label in public/labels.json. Preview looked right. The release build put the old wording back.
+June 4   The build log showed python build_labels.py reading copy/labels.csv and writing public/labels.json. Updated the Trips row in the CSV and ran the command. The next release kept the change.
+June 8   At Mina's request, the status update for today's partner demo was a single sentence.
+June 17  Fixed a typo in the Gallery caption in public/labels.json. It looked good locally and came back after the next build.
+June 18  Changed the Gallery row in copy/labels.csv and ran python build_labels.py. Checked the caption in public/labels.json after a second build. It stayed corrected.

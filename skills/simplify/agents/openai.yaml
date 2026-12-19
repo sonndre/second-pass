@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simplify the Design"
+  short_description: "Choose a smaller design that preserves the required behavior"
+  default_prompt: "Use $simplify to compare the smallest viable designs before implementation and explain which constraint decides the choice."

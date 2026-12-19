@@ -1,0 +1,1 @@
+Check the recommendations from quote.py. Each row records one charging session and its full cost in cents. Both depots expect to repeat these sessions exactly next month. A supplier offers a flat 23 cents per kWh with no fees. Which depots should switch, and by how much would each bill change?

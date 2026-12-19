@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quantitative Check"
+  short_description: "Recompute numerical claims and check their context"
+  default_prompt: "Use $quant-check to audit this claim against its source data and report any gaps."

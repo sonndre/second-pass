@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a Knowledge Base"
+  short_description: "Build and maintain a source-linked Markdown knowledge base"
+  default_prompt: "Use $bible to turn the supplied sources into a local Markdown knowledge base with an index and traceable claims."

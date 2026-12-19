@@ -1,0 +1,9 @@
+The warehouse scanner sends a validated stream of (kind, SKU, units) records. A count reports the quantity now on the shelf for that SKU. A move reports a signed change in quantity. Apply records in the order received. A new SKU starts at zero.
+
+We maintain both the app and the scanner. They ship together. The proposed updater has a handler for each kind of record and discovers handler packages at startup so that outside vendors could install extensions someday.
+
+Starting stock is 8 mugs and 3 bowls. The scanner sends
+    move   mug    +4
+    count  mug     7
+    move   mug    -2
+    move   plate  +6

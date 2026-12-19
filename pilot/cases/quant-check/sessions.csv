@@ -1,0 +1,5 @@
+depot,session,kwh,cost_cents
+North,101,10,80
+South,102,50,400
+North,103,90,2880
+South,104,50,1600

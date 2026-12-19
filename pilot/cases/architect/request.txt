@@ -1,0 +1,1 @@
+Our makerspace is adding a phone booking page alongside the desk kiosk. A volunteer proposed that the phone app cancel the old slot, then book the new one. Based on booking.txt, sketch the interface you would ship, where you would enforce the rules, and how to roll it out. Walk through a busy moment at the desk and suggest an acceptance check. Design only.

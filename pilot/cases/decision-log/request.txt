@@ -1,0 +1,1 @@
+I'm handing the rehearsal-room booking app to the next student maintainer. Add a concise Markdown decision log to this project so they can see what we chose, when, why and what it costs us. Make changes of mind clear and point each entry back to the notes. Leave out routine work and private details, and keep the notes unchanged.

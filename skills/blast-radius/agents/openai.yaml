@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blast Radius"
+  short_description: "Test how a change affects downstream consumers"
+  default_prompt: "Use $blast-radius to check which downstream consumers this change can break and show the evidence."

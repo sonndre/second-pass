@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Workflow"
+  short_description: "Select and run the skills a task needs"
+  default_prompt: "Use $workflow to carry this task through implementation and verification, choosing the relevant skills autonomously."

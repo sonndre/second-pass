@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Log"
+  short_description: "Record consequential choices and supporting evidence"
+  default_prompt: "Use $decision-log to capture the important project decisions, evidence and conditions for revisiting them."
